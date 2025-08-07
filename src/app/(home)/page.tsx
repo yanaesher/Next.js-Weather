@@ -9,7 +9,6 @@ import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import Image from "next/image";
 import { Droplet, Thermometer, Wind } from "lucide-react";
 import { motion } from "framer-motion";
-import { initialize } from "next/dist/server/lib/render-server";
 
 export default function Home() {
   const [weather, setWeather] = useState<WeatherApiResponse | null>(null);
